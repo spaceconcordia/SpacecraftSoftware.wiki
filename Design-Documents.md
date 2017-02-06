@@ -5,6 +5,7 @@
 ## Use Cases
 
 ## Domain Diagram
+[[images/DomainModel.png]]
 
 ## System Sequence Diagram
 
