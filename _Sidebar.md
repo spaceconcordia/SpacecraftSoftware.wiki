@@ -1,3 +1,4 @@
+- [Home](#home)
 - [Design Documents](#design-documents)
   * [Requirements](#requirements)
   * [Use Cases](#use-cases)
