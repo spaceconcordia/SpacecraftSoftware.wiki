@@ -1,4 +1,4 @@
-- [Home](#home)
+
 - [Design Documents](#design-documents)
   * [Requirements](#requirements)
   * [Use Cases](#use-cases)
@@ -18,5 +18,3 @@
       - [Nominal Mode](#nominal-mode)
       - [Whatchdog Signal](#whatchdog-signal)
   * [Sequence Diagrams](#sequence-diagrams)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
