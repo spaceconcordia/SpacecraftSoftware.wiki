@@ -10,7 +10,7 @@
 ### Satellite
 [[images/SW Domain Model.png]]
 ### Groundstation
-[[images/SW Domain Model Groundstation]]
+[[images/SW Domain Model Groundstation.png]]
 
 ## System Sequence Diagram
 
