@@ -2,7 +2,7 @@
 - [Design Documents](#design-documents)
   * [Requirements](#requirements)
   * [Use Cases](#use-cases)
-  * [Domain Diagrams](#domain-diagram)
+  * [Domain Diagrams](#domain-diagrams)
   * [System Sequence Diagram](#system-sequence-diagram)
     + [Ground Station](#ground-station)
       - [Shell Command](#shell-command)
