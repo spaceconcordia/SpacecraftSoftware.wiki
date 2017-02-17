@@ -18,7 +18,7 @@
 [[images/GetLog()-1.png | height = 300px]]<br />
 [[images/SSD diagram- settime-1.png | height = 300px]]<br />
 [[images/Ping Command Diagram-1.png | height = 300px]]<br />
-[[images/GetTime() and Watchdog-1.png | height = 300px]]<br />
+[[images/GetTime() and Watchdog-1.png | height = 500px]]<br />
 
 ###Satellite
 [[images/Payload Execution-1.png | height = 300px]]<br />
