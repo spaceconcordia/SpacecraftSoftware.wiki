@@ -13,18 +13,18 @@
 ## System Sequence Diagram
 
 ###Ground Station
-[[images/ShellCommand_SSD-1.png | height = 300px]]
-[[images/reboot()-1.png | height = 300px]]
-[[images/GetLog()-1.png | height = 300px]]
-[[images/SSD diagram- settime-1.png | height = 300px]]
-[[images/Ping Command Diagram-1.png | height = 300px]]
-[[images/GetTime() and Watchdog-1.png | height = 300px]]
+[[images/ShellCommand_SSD-1.png | height = 300px]]<br />
+[[images/reboot()-1.png | height = 300px]]<br />
+[[images/GetLog()-1.png | height = 300px]]<br />
+[[images/SSD diagram- settime-1.png | height = 300px]]<br />
+[[images/Ping Command Diagram-1.png | height = 300px]]<br />
+[[images/GetTime() and Watchdog-1.png | height = 300px]]<br />
 
 ###Satellite
-[[images/Payload Execution-1.png | height = 300px]]
-[[images/Beacon Mode-1.png | height = 300px]]
-[[images/EnterCriticalMode-1.png | height = 300px]]
-[[images/LowPowerMode-1.png | height = 300px]]
-[[images/Restore Nominal Mode-1.png | height = 300px]]
+[[images/Payload Execution-1.png | height = 300px]]<br />
+[[images/Beacon Mode-1.png | height = 300px]]<br />
+[[images/EnterCriticalMode-1.png | height = 300px]]<br />
+[[images/LowPowerMode-1.png | height = 300px]]<br />
+[[images/Restore Nominal Mode-1.png | height = 300px]]<br />
 
 ## Sequence Diagrams
