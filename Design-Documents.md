@@ -6,8 +6,11 @@
 [[images/Basestation Use Cases-1.png]]
 [[images/Satellite Use Cases-1.png]]
 
-## Domain Diagram
+## Domain Diagrams
+### Satellite
 [[images/SW Domain Model.png]]
+### Groundstation
+[[images/SW Domain Model Groundstation]]
 
 ## System Sequence Diagram
 
