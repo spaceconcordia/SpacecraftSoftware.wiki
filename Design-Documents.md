@@ -7,7 +7,6 @@
 [[images/Satellite Use Cases-1.png]]
 
 ## Domain Diagram
-[[images/DomainModel.png]]
 [[images/SW Domain Model.png]]
 
 ## System Sequence Diagram
